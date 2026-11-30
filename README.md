@@ -1,6 +1,6 @@
-# 👩🏻‍💻 Sabrina Rodrigues
+#  Sabrina Rodrigues
 
-**`CyberSecurity IAM`**
+**`CyberSecurity `**
 
 Me chamo Sabrina da Silva Rodrigues, tenho 22 anos e moro em São Paulo. Atualmente, estou cursando Ciência da Computação na FMU e trabalho na área de Cyber Security, em Security Operations, como estagiária.
 
