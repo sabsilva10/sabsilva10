@@ -2,7 +2,9 @@
 
 **`CyberSecurity IAM`**
 
-Me chamo Sabrina da Silva Rodrigues, tenho 21 anos e sou natural do Rio Grande do Sul. Concluí o ensino médio no IFRS, com o curso técnico em informática. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na PUCRS. Sou apaixonada por tecnologia e compartilho meu conhecimento através do meu canal no YouTube "[Larissa Kich](https://www.youtube.com/@larissakich)", onde ensino a criar projetos web, e também através do Instagram, com o perfil chamado "[Dev em Dev](https://www.instagram.com/dev_em_dev/)".
+Me chamo Sabrina da Silva Rodrigues, tenho 22 anos e moro em São Paulo. Atualmente, estou cursando Ciência da Computação na FMU e trabalho na área de Cyber Security, em Security Operations, como estagiária.
+
+Sou apaixonada por tecnologia e gosto de unir segurança da informação e programação: desenvolvo automações em Python para governança de acessos, como extração de usuários e perfis, auditoria de acessos e provisionamento. Estou sempre estudando e construindo projetos novos para evoluir na área.".
 
 <p align="left">
     <a href="https://www.youtube.com/@larissakich?sub_confirmation=1">
